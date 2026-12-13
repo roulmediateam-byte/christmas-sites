@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Christmas website demos</title>
-<meta name="description" content="Seven animated sample one-page Christmas websites for made-up local businesses: a dental clinic, a strength gym, an air-con and electrical tradie, a bakery café, a skin clinic, a law firm and an online gift shop. Each has its own look with falling snow, bubbles, confetti or steam, a live countdown, scroll reveals, holiday hours, a seasonal offer, services with prices and a January booking form.">
+<meta name="description" content="Thirteen animated sample one-page Christmas websites for made-up local businesses: a dental clinic, a strength gym, an air-con and electrical tradie, a bakery café, a skin clinic, a law firm, an online gift shop, a wildlife park, a restaurant, a boutique hotel, a hair salon, a florist and an events venue. Each has its own look with falling snow, bubbles, confetti or steam, a live countdown, scroll reveals, holiday hours, a seasonal offer, services with prices and a January booking form.">
 <meta property="og:title" content="Christmas website demos">
-<meta property="og:description" content="Seven sample one-page Christmas websites for local businesses, each with its own animated look.">
+<meta property="og:description" content="Thirteen sample one-page Christmas websites for local businesses, each with its own animated look.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#18181b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Bebas+Neue&family=Archivo+Black&family=Young+Serif&family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Libre+Baskerville:wght@700&family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Bebas+Neue&family=Archivo+Black&family=Young+Serif&family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Libre+Baskerville:wght@700&family=Fredoka:wght@500;700&family=Righteous&family=Abril+Fatface&family=DM+Serif+Display&family=Pacifico&family=Unbounded:wght@700&family=Syne:wght@800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#121214);--ink:light-dark(#18181b,#f1f1f3);--soft:light-dark(#f6f6f7,#1c1c20);--line:light-dark(#e4e4e7,#2e2e34);--muted:light-dark(#5b5b63,#b4b4bd)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -192,6 +192,30 @@ footer b{font-family:var(--disp);font-weight:var(--dw);font-size:24px}
 .t-cafe .card{border-radius:6px;transform:rotate(var(--r,0deg))}
 .t-cafe .card:hover{transform:rotate(0) translateY(-4px)}
 .t-trades .card{border-radius:10px}
+.rays{animation:spin 24s linear infinite}
+.snipA{animation:snipA 1.3s ease-in-out infinite;transform-origin:200px 180px}
+.snipB{animation:snipB 1.3s ease-in-out infinite;transform-origin:200px 180px}
+@keyframes snipA{50%{transform:rotate(15deg)}}
+@keyframes snipB{50%{transform:rotate(-15deg)}}
+.sway2{animation:sway 4s ease-in-out infinite;transform-origin:200px 330px}
+.disco{animation:disco 1.6s linear infinite}
+@keyframes disco{to{transform:translateX(-40px)}}
+.t-attraction .card{border-radius:26px 6px 26px 6px}
+.t-attraction .btn,.t-attraction nav a.cta,.t-attraction button{border-radius:14px}
+.t-restaurant .hero h1{font-size:clamp(42px,6.2vw,74px)}
+.t-restaurant .card{border-radius:0;border:0;border-bottom:2px solid var(--acc);background:transparent;padding-inline:0}
+.t-restaurant .offer{background:#2a0d12}
+.t-stay .hero h1{font-size:clamp(44px,6.4vw,76px)}
+.t-stay .card{border-radius:16px;border-top:6px solid var(--c1)}
+.t-stay .btn,.t-stay nav a.cta,.t-stay button{border-radius:6px}
+.t-salon .hero h1{font-size:clamp(34px,5.6vw,66px);text-transform:uppercase;letter-spacing:-.01em;line-height:1.05}
+.t-salon .card{border-radius:0;box-shadow:6px 6px 0 var(--acc)}
+.t-salon .btn,.t-salon nav a.cta,.t-salon button{border-radius:0}
+.t-florist .hero h1{font-size:clamp(40px,5.8vw,68px);line-height:1.3}
+.t-florist .card,.t-florist .box{border-radius:40px 40px 16px 16px}
+.t-venue .hero h1{font-size:clamp(44px,8vw,96px);line-height:.95;letter-spacing:-.02em}
+.t-venue .card{border-radius:14px}
+.t-venue .offer{background:#140a26}
 @media(max-width:820px){.hero .wrap,.two,.offer .wrap,.temp{grid-template-columns:minmax(0,1fr)}.hero.rev .wrap>div:first-child{order:0}nav a:not(.cta):not(.all){display:none}form{grid-template-columns:minmax(0,1fr)}.badge{width:96px;height:96px;top:auto;bottom:12px;right:12px}.slant{clip-path:none;padding-block:64px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.w{opacity:1!important;transform:none!important}.marq div{transform:none}}
 </style>
@@ -210,7 +234,13 @@ trades:a=>`<svg class="art" viewBox="0 0 400 360" role="img" aria-label="An air 
 cafe:a=>`<svg class="art" viewBox="0 0 400 360" role="img" aria-label="A steaming coffee cup beside a mince pie"><ellipse cx="200" cy="332" rx="160" ry="16" fill="#000" opacity=".18"/><g fill="none" stroke="${W}" stroke-width="7" stroke-linecap="round" opacity=".8"><path class="steam" d="M120 130q-16-24 0-48t0-48"/><path class="steam" d="M160 130q-16-24 0-48t0-48"/><path class="steam" style="animation-delay:2s" d="M200 130q-16-24 0-48t0-48"/></g><path d="M80 150h160l-18 164H98z" fill="${W}"/><path d="M240 180a38 38 0 0 1 0 76" fill="none" stroke="${W}" stroke-width="16"/><rect x="96" y="200" width="128" height="34" fill="${a}"/><g transform="translate(300 270)"><ellipse rx="74" ry="26" cy="30" fill="${a}"/><path d="M-74 30q0-56 74-56t74 56z" fill="#f6d7a7"/><g fill="#7a3b2a"><circle cx="-30" cy="6" r="6"/><circle cx="6" cy="-6" r="6"/><circle cx="36" cy="10" r="6"/></g>${star(0,-26,12,W,.4)}</g></svg>`,
 spa:a=>`<svg class="art" viewBox="0 0 400 360" role="img" aria-label="A serum bottle with a swaying eucalyptus sprig"><ellipse cx="200" cy="334" rx="140" ry="16" fill="#000" opacity=".15"/><g class="sway"><path d="M300 330Q296 200 250 70" fill="none" stroke="${W}" stroke-width="6"/>${[0,1,2,3,4,5].map(i=>`<ellipse cx="${i%2?286-i*8:316-i*8}" cy="${300-i*42}" rx="26" ry="16" fill="${W}" opacity=".85" transform="rotate(${i%2?-30:30} ${i%2?286-i*8:316-i*8} ${300-i*42})"/>`).join("")}</g><rect x="130" y="130" width="100" height="190" rx="22" fill="${W}"/><rect x="156" y="96" width="48" height="40" rx="8" fill="${a}"/><rect x="168" y="52" width="24" height="50" rx="10" fill="${W}"/><rect x="150" y="190" width="60" height="70" rx="10" fill="${a}" opacity=".6"/>${star(90,90,16,W,0)}${star(80,250,10,W,.8)}${star(250,60,12,W,1.3)}</svg>`,
 law:a=>`<svg class="art" viewBox="0 0 400 360" role="img" aria-label="A document and a calendar turned to January"><rect x="60" y="70" width="170" height="230" rx="12" fill="${W}"/><g stroke="${K}" stroke-width="8" stroke-linecap="round" opacity=".3"><path d="M90 120h110M90 150h110M90 180h80M90 210h100"/></g><path d="M100 262q20-26 40 0t40 0" fill="none" stroke="${a}" stroke-width="6" stroke-linecap="round" class="fan"/><rect x="200" y="140" width="150" height="150" rx="14" fill="${W}"/><rect x="200" y="140" width="150" height="42" rx="14" fill="${a}"/><text x="275" y="170" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="800" font-size="22" fill="${K}">JAN</text><text x="275" y="258" text-anchor="middle" font-family="Libre Baskerville,serif" font-weight="700" font-size="64" fill="${K}">11</text>${star(350,100,12,a,.5)}</svg>`,
-shop:a=>`<svg class="art" viewBox="0 0 400 360" role="img" aria-label="A wrapped gift box with a bouncing lid"><ellipse cx="200" cy="334" rx="150" ry="16" fill="#000" opacity=".18"/><rect x="96" y="170" width="208" height="150" rx="10" fill="${W}"/><rect x="186" y="170" width="28" height="150" fill="${a}"/><g class="lid" style="transform-origin:200px 170px"><rect x="80" y="130" width="240" height="48" rx="10" fill="${W}"/><rect x="186" y="130" width="28" height="48" fill="${a}"/><path d="M200 130q-60-60-80-20t80 20q60-60 80-20t-80 20" fill="none" stroke="${a}" stroke-width="14" stroke-linejoin="round"/></g>${star(70,110,16,a,0)}${star(340,90,12,W,.5)}${star(350,250,18,a,1)}${star(50,270,10,W,1.4)}</svg>`
+shop:a=>`<svg class="art" viewBox="0 0 400 360" role="img" aria-label="A wrapped gift box with a bouncing lid"><ellipse cx="200" cy="334" rx="150" ry="16" fill="#000" opacity=".18"/><rect x="96" y="170" width="208" height="150" rx="10" fill="${W}"/><rect x="186" y="170" width="28" height="150" fill="${a}"/><g class="lid" style="transform-origin:200px 170px"><rect x="80" y="130" width="240" height="48" rx="10" fill="${W}"/><rect x="186" y="130" width="28" height="48" fill="${a}"/><path d="M200 130q-60-60-80-20t80 20q60-60 80-20t-80 20" fill="none" stroke="${a}" stroke-width="14" stroke-linejoin="round"/></g>${star(70,110,16,a,0)}${star(340,90,12,W,.5)}${star(350,250,18,a,1)}${star(50,270,10,W,1.4)}</svg>`,
+attraction:a=>`<svg class="art" viewBox="0 0 400 360" role="img" aria-label="A koala in a Santa hat beside a park ticket, under a spinning sun"><g class="rays" style="transform-origin:330px 66px">${[0,45,90,135,180,225,270,315].map(r=>`<rect x="326" y="18" width="8" height="18" rx="4" fill="${a}" transform="rotate(${r} 330 66)"/>`).join("")}<circle cx="330" cy="66" r="26" fill="${a}"/></g><ellipse cx="180" cy="336" rx="120" ry="14" fill="#000" opacity=".15"/><g class="bob"><circle cx="96" cy="136" r="46" fill="#b8bec6"/><circle cx="96" cy="136" r="24" fill="#f2d7dc"/><circle cx="264" cy="136" r="46" fill="#b8bec6"/><circle cx="264" cy="136" r="24" fill="#f2d7dc"/><ellipse cx="180" cy="200" rx="104" ry="96" fill="#d3d8de"/><circle cx="142" cy="186" r="10" fill="${K}"/><circle cx="218" cy="186" r="10" fill="${K}"/><ellipse cx="180" cy="224" rx="24" ry="32" fill="#3a3a40"/><path d="M162 270q18 10 36 0" fill="none" stroke="${K}" stroke-width="6" stroke-linecap="round"/>${hat(186,112,-10)}</g><g class="sway"><g transform="rotate(-10 320 270)"><rect x="262" y="240" width="116" height="60" rx="8" fill="${W}"/><path d="M290 240v60" stroke="${a}" stroke-width="3" stroke-dasharray="6 5"/><text x="334" y="278" text-anchor="middle" font-family="Righteous,sans-serif" font-size="19" fill="${K}">ADMIT</text></g></g>${star(50,70,14,W,.4)}${star(40,260,12,a,1)}</svg>`,
+restaurant:a=>`<svg class="art" viewBox="0 0 400 360" role="img" aria-label="A cloche lifting off a Christmas roast, beside a glass of red wine"><ellipse cx="190" cy="322" rx="164" ry="18" fill="#000" opacity=".18"/><ellipse cx="170" cy="292" rx="140" ry="26" fill="${W}"/><ellipse cx="170" cy="286" rx="100" ry="16" fill="#ece5dc"/><ellipse cx="170" cy="272" rx="64" ry="26" fill="#a0522d"/><ellipse cx="160" cy="262" rx="30" ry="9" fill="#c46a3a"/><circle cx="132" cy="262" r="7" fill="#7cb518"/><circle cx="208" cy="258" r="7" fill="#e63946"/><g fill="none" stroke="${W}" stroke-width="6" stroke-linecap="round" opacity=".8"><path class="steam" d="M140 240q-12-18 0-36t0-36"/><path class="steam" d="M196 240q-12-18 0-36t0-36"/></g><g class="lid" style="transform-origin:50px 282px"><path d="M50 282a120 112 0 0 1 240 0z" fill="${a}"/><rect x="38" y="276" width="264" height="12" rx="6" fill="${a}"/><circle cx="170" cy="164" r="14" fill="${a}"/><path d="M98 236q18-48 66-58" fill="none" stroke="${W}" stroke-width="8" stroke-linecap="round" opacity=".45"/></g><g class="sway"><path d="M322 130h48l-6 58a18 18 0 0 1-36 0z" fill="${W}" opacity=".9"/><path d="M328 160h36l-3 28a15 15 0 0 1-30 0z" fill="#8b1e3f"/><path d="M346 206v74M326 282h40" stroke="${W}" stroke-width="6" stroke-linecap="round"/></g>${star(46,80,14,a,.2)}${star(290,60,10,W,.8)}</svg>`,
+stay:a=>`<svg class="art" viewBox="0 0 400 360" role="img" aria-label="A seaside guesthouse at night with glowing windows and a wreath on the door"><circle cx="334" cy="62" r="30" fill="${W}" opacity=".92"/><circle cx="324" cy="54" r="6" fill="#000" opacity=".08"/><circle cx="344" cy="72" r="4" fill="#000" opacity=".08"/><path d="M70 160L200 76l130 84z" fill="${K}" opacity=".85"/><rect x="90" y="156" width="220" height="150" fill="${W}"/>${[0,1,2].map(c=>`<rect class="tws" style="animation-delay:${c*.6}s" x="${112+c*66}" y="174" width="44" height="40" rx="4" fill="${a}"/>`).join("")}${[0,2].map(c=>`<rect class="tws" style="animation-delay:${.3+c*.5}s" x="${112+c*66}" y="236" width="44" height="40" rx="4" fill="${a}"/>`).join("")}<rect x="180" y="236" width="40" height="70" rx="4" fill="${K}" opacity=".8"/><circle cx="200" cy="258" r="12" fill="none" stroke="#3f8f4f" stroke-width="7"/><path d="M194 268l6 6 6-6" fill="#e63946"/><g fill="none" stroke="${W}" stroke-width="6" stroke-linecap="round" opacity=".75"><path class="fan" d="M10 326q30-14 60 0t60 0t60 0t60 0t60 0t60 0t60 0"/><path class="fan" style="animation-delay:-.7s" d="M-20 346q30-14 60 0t60 0t60 0t60 0t60 0t60 0t60 0"/></g>${star(50,60,12,W,0)}${star(110,36,8,a,.7)}${star(250,40,10,W,1.2)}${star(30,140,8,a,.4)}</svg>`,
+salon:a=>`<svg class="art" viewBox="0 0 400 360" role="img" aria-label="A pair of scissors snipping, with sparkles"><ellipse cx="200" cy="336" rx="120" ry="12" fill="#000" opacity=".15"/><g class="snipA"><path d="M194 188L344 106L352 120L206 194Z" fill="${W}"/><path d="M200 180L134 232" stroke="${W}" stroke-width="12" stroke-linecap="round"/><circle cx="112" cy="252" r="30" fill="none" stroke="${a}" stroke-width="14"/></g><g class="snipB"><path d="M194 172L344 254L352 240L206 166Z" fill="${W}" opacity=".85"/><path d="M200 180L134 128" stroke="${W}" stroke-width="12" stroke-linecap="round"/><circle cx="112" cy="108" r="30" fill="none" stroke="${a}" stroke-width="14"/></g><circle cx="200" cy="180" r="9" fill="${K}"/><g stroke="${a}" stroke-width="5" stroke-linecap="round"><path class="tws" d="M366 160h22"/><path class="tws" style="animation-delay:.4s" d="M362 140l16-10"/><path class="tws" style="animation-delay:.8s" d="M362 182l16 10"/></g>${star(300,50,14,a,.2)}${star(330,300,12,W,.9)}${star(60,40,10,W,1.3)}</svg>`,
+florist:a=>{const fl=(x,y,c,dl)=>`<g class="tws" style="animation-delay:${dl}s;animation-duration:3s">${[0,72,144,216,288].map(r=>`<ellipse cx="${x}" cy="${y-16}" rx="11" ry="17" fill="${c}" transform="rotate(${r} ${x} ${y})"/>`).join("")}<circle cx="${x}" cy="${y}" r="9" fill="#ffd23f"/></g>`;return `<svg class="art" viewBox="0 0 400 360" role="img" aria-label="A bouquet of Christmas flowers wrapped in paper, swaying"><ellipse cx="200" cy="340" rx="110" ry="12" fill="#000" opacity=".15"/><g class="sway2"><g stroke="#3f8f4f" stroke-width="6" stroke-linecap="round" fill="none"><path d="M200 300L130 110"/><path d="M200 300L200 80"/><path d="M200 300L270 110"/><path d="M200 300L160 150"/><path d="M200 300L240 150"/></g><g fill="#5fae6e">${[[150,170,-30],[250,170,30],[176,120,-10],[226,124,14]].map(([x,y,r])=>`<ellipse cx="${x}" cy="${y}" rx="10" ry="24" transform="rotate(${r} ${x} ${y})"/>`).join("")}</g>${fl(130,110,"#e63946",0)}${fl(270,110,"#ffffff",.6)}${fl(200,80,a,1.2)}${fl(160,150,"#ffffff",1.8)}${fl(240,150,"#e63946",2.4)}<path d="M120 200L200 330L280 200Z" fill="${W}" opacity=".95"/><path d="M160 200L200 330L240 200Z" fill="#000" opacity=".06"/><path d="M178 262q-30-24-34 0t34 0q30-24 34 0t-34 0" fill="none" stroke="${a}" stroke-width="8" stroke-linejoin="round"/></g>${star(60,80,14,W,.3)}${star(340,70,12,a,.9)}${star(340,250,10,W,1.5)}</svg>`;},
+venue:a=>{let q="";const sh=["#e9edf1","#b9c1c9","#ffffff","#9aa3ad",a];for(let c=0;c<13;c++)for(let r=0;r<11;r++)q+=`<rect x="${100+c*20}" y="${60+r*20}" width="18" height="18" fill="${sh[((c%2)*3+r)%5]}"/>`;return `<svg class="art" viewBox="0 0 400 360" role="img" aria-label="A spinning mirror ball with sparkles"><defs><clipPath id="dclip"><circle cx="200" cy="160" r="90"/></clipPath></defs><path d="M200 0v70" stroke="${W}" stroke-width="5" opacity=".7"/><ellipse cx="200" cy="334" rx="110" ry="12" fill="#000" opacity=".15"/><g opacity=".35" fill="${a}"><path class="tws" d="M200 160L40 330h60z"/><path class="tws" style="animation-delay:.9s" d="M200 160L360 330h-60z"/></g><circle cx="200" cy="160" r="90" fill="#9aa3ad"/><g clip-path="url(#dclip)"><g class="disco">${q}</g></g><circle cx="200" cy="160" r="90" fill="none" stroke="${W}" stroke-width="3" opacity=".6"/><ellipse cx="168" cy="118" rx="28" ry="16" fill="#fff" opacity=".35"/>${star(70,70,16,a,0)}${star(330,80,14,W,.5)}${star(320,250,12,a,1)}${star(80,250,10,W,1.4)}${star(350,170,8,a,.7)}</svg>`;}
 };
 const D=[
 
@@ -276,7 +306,61 @@ st:"The gift guide",items:[["Christmas hamper","$89","Shortbread, tea, jam and a
 ht:"Delivery cut-offs",hours:[["Interstate standard","Order by Wed 16 Dec"],["Sydney standard","Order by Fri 18 Dec"],["Sydney express","Order by Mon 21 Dec"],["Gift cards","Any time"],["Shipping resumes","Mon 4 Jan"]],
 bt:"Gifts for your team",bx:"Ten or more hampers? Ask about a bulk price and a card with your logo.",
 ft:"Corporate and bulk orders",fl:"Tell us how many and when you need them. We'll send a quote by email.",opts:["10 to 24 hampers","25 or more","Custom branding","Something else"],dates:["Before Christmas","January","Later in 2027"],
-addr:"Online store, dispatching from Sydney",ph:"02 5550 0700",em:"hello@gumleaf.example"}];
+addr:"Online store, dispatching from Sydney",ph:"02 5550 0700",em:"hello@gumleaf.example"},
+{id:"attraction",art:"attraction",name:"Banksia Bay Wildlife Park",kind:"Wildlife park and tours",disp:"Righteous,sans-serif",dw:400,c1:"#1f7a4d",c2:"#155a38",acc:"#ffc93c",onacc:K,txtc:"light-dark(#1f7a4d,#86d9ab)",
+h1:"Summer holidays with the koalas",sub:"Keeper talks, koala encounters and guided twilight tours every day of the school holidays. Book tickets online and skip the queue at the gate.",cta:"Book tickets",
+strip:["Open every day except 25 Dec","Twilight tours from 26 Dec","Kids under 4 free"],
+ot:"Give a koala encounter this Christmas",ox:"Gift vouchers for entry or a keeper-led encounter, emailed straight away with your message.",ob:"Buy a gift voucher",
+st:"Tickets and tours",items:[["Day entry","$39 adult, $22 child","All-day entry, keeper talks and the reptile house."],["Family pass","$110","Two adults and up to three kids."],["Koala encounter","$65 per person","Twenty minutes up close with a keeper. Ages 4 and up."],["Twilight tour","$49","A guided walk at dusk to see the park's night animals."]],
+ht:"Holiday opening hours",hours:[["Mon 21 to Thu 24 Dec","9am to 5pm"],["Fri 25 Dec","Closed"],["Sat 26 Dec to Sun 31 Jan","9am to 6pm"],["Twilight tours","Daily from 26 Dec, 7:30pm"]],
+bt:"School holiday program",bx:"Junior keeper mornings for ages 7 to 12 run every Tuesday and Thursday in January. Places are limited.",
+ft:"Book your visit",fl:"Pick a ticket and a day. We'll email your tickets with a QR code for the gate.",opts:["Day entry","Family pass","Koala encounter","Twilight tour","Junior keeper morning"],dates:["Before Christmas","26 Dec to 3 Jan","Later in January"],
+addr:"120 Example Road, Sydney NSW",ph:"02 5550 0800",em:"tickets@banksiabay.example"},
+{id:"restaurant",art:"restaurant",name:"Olive & Ember",kind:"Restaurant",disp:"Abril Fatface,serif",dw:400,c1:"#7a1f2b",c2:"#561520",acc:"#e9b44c",onacc:K,txtc:"light-dark(#7a1f2b,#f2a3ad)",
+h1:"Christmas Day lunch, booked and sorted",sub:"A four-course Christmas lunch, end-of-year group dinners and a New Year's Eve tasting menu. Tables are filling, so book yours now.",cta:"Book a table",
+strip:["Christmas lunch $145 a head","Group menus for 10 to 40","NYE tasting menu, two sittings"],
+ot:"Give dinner for two",ox:"Gift vouchers from $100, emailed with your message and good for 12 months.",ob:"Buy a voucher",
+st:"Holiday menus",items:[["Christmas Day lunch","$145 per adult","Four courses with glazed ham, roast turkey and pudding. Kids $65."],["Group dinners","From $79 per head","A shared banquet for 10 to 40, with a private room for bigger groups."],["New Year's Eve tasting menu","$195","Seven courses. Sittings at 6pm and 9pm."],["Walk-in lunch","From $28","Our regular menu, Tuesday to Sunday, until 23 December."]],
+ht:"Christmas and New Year hours",hours:[["Tue 22 and Wed 23 Dec","12pm to 10pm"],["Thu 24 Dec","12pm to 4pm"],["Fri 25 Dec","Christmas lunch, 12pm and 2:30pm"],["Sat 26 to Wed 30 Dec","Closed"],["Thu 31 Dec","NYE sittings, 6pm and 9pm"],["Fri 1 to Tue 5 Jan","Closed"],["Wed 6 Jan","Normal hours"]],
+bt:"Dietary needs",bx:"Every Christmas course has a vegetarian and a gluten-free option. Tell us when you book.",
+ft:"Book a table",fl:"Choose a menu and a date. We'll confirm your booking by email and text.",opts:["Christmas Day lunch","Group dinner","New Year's Eve","Gift voucher","Something else"],dates:["Before Christmas","Christmas Day","New Year's Eve"],
+addr:"45 Example Street, Sydney NSW",ph:"02 5550 0900",em:"bookings@oliveandember.example"},
+{id:"stay",art:"stay",name:"Seacliff House",kind:"Boutique hotel",disp:"DM Serif Display,serif",dw:400,c1:"#16324f",c2:"#0f243a",acc:"#f2c14e",onacc:K,txtc:"light-dark(#16324f,#9cc3ea)",
+h1:"A coastal stay for the holidays",sub:"Twelve rooms a short walk from the beach. Christmas and New Year packages, summer midweek deals and gift vouchers.",cta:"Check dates",
+strip:["Christmas package, 3 nights","New Year's Eve rooftop party","Late checkout in January"],
+ot:"Give a weekend away",ox:"Stay vouchers from $250, emailed with your message and valid for 18 months.",ob:"Buy a stay voucher",
+st:"Rooms and packages",items:[["Garden room","From $260 a night","Queen bed, courtyard and breakfast for two."],["Ocean view room","From $340 a night","King bed and a balcony facing the water."],["Christmas package","$1,150","Three nights from 24 Dec, Christmas lunch and a bottle of bubbles."],["Summer midweek","3 nights for the price of 2","Sunday to Thursday stays in January."]],
+ht:"Holiday reception hours",hours:[["Every day","7am to 10pm"],["Check-in","From 2pm"],["Check-out","By 10am, or 12pm in January"],["Thu 31 Dec","Rooftop party from 8pm"]],
+bt:"New Year's Eve",bx:"Guests staying on 31 December get free entry to the rooftop party, with a view of the fireworks.",
+ft:"Check dates",fl:"Tell us when you'd like to stay and we'll reply with rooms and prices.",opts:["Garden room","Ocean view room","Christmas package","Summer midweek","Gift voucher"],dates:["Christmas","New Year","January"],
+addr:"8 Example Parade, Sydney NSW",ph:"02 5550 1000",em:"stay@seacliffhouse.example"},
+{id:"salon",art:"salon",name:"Fringe & Fade",kind:"Hair salon and barber",disp:"Unbounded,sans-serif",dw:700,c1:"#2d2a32",c2:"#1c1a20",acc:"#ff5fa2",onacc:K,txtc:"light-dark(#b0306e,#ff9cc8)",
+h1:"Fresh cuts before Christmas",sub:"Cuts, colour and fades for the party season. Late nights the week before Christmas, and January bookings are open now.",cta:"Book a chair",
+strip:["Late nights to 9pm, 21 to 23 Dec","Walk-in fades daily","Closed 25 Dec to 4 Jan"],
+ot:"Gift a fresh look",ox:"Salon vouchers from $50, emailed with your message.",ob:"Buy a voucher",
+st:"Services",items:[["Cut and blow-dry","From $95","Wash, cut and style with a senior stylist."],["Men's cut or skin fade","$45","Clippers, scissors and a hot towel finish."],["Colour and foils","From $160","Half-head foils, toner and a blow-dry."],["Party blow-out","$55","Big, smooth or curled, ready for the night."]],
+ht:"Christmas and New Year hours",hours:[["Mon 21 to Wed 23 Dec","8am to 9pm"],["Thu 24 Dec","8am to 3pm"],["Fri 25 Dec to Mon 4 Jan","Closed"],["Tue 5 Jan","9am to 6pm"]],
+bt:"Short on time?",bx:"The barber chairs take walk-ins every day until 23 December. Expect a short wait on late nights.",
+ft:"Book a chair",fl:"Pick a service and a time that suits. We'll text to confirm.",opts:["Cut and blow-dry","Men's cut or fade","Colour","Blow-out","Gift voucher"],dates:["Mon 21 to Wed 23 Dec","Thu 24 Dec","Week of 4 Jan"],
+addr:"Shop 9, 3 Example Street, Sydney NSW",ph:"02 5550 1100",em:"book@fringeandfade.example"},
+{id:"florist",art:"florist",name:"Wild Fern Florist",kind:"Florist",disp:"Pacifico,cursive",dw:400,c1:"#2f6b4f",c2:"#214c38",acc:"#ff8fa3",onacc:K,txtc:"light-dark(#2f6b4f,#9fdcbc)",
+h1:"Christmas flowers, delivered",sub:"Wreaths, table centrepieces and bouquets, made fresh and delivered across Sydney. Order by 12pm on 23 December for Christmas Eve delivery.",cta:"Order flowers",
+strip:["Order by 12pm, 23 Dec","Christmas Eve delivery","Wreath workshop Sat 19 Dec"],
+ot:"Native Christmas wreaths",ox:"Fresh wreaths with banksia, eucalyptus and gum nuts, from $85.",ob:"Order a wreath",
+st:"Christmas range",items:[["Native wreath","From $85","Banksia, eucalyptus and gum nuts on a 40cm base."],["Table centrepiece","$75","A low arrangement with candles, made to last the week."],["Christmas bouquet","From $90","Seasonal blooms, wrapped and ready to give."],["Wreath workshop","$120","Make your own with us on Saturday 19 December at 10am."]],
+ht:"Christmas delivery and hours",hours:[["Mon 21 to Wed 23 Dec","7am to 6pm"],["Thu 24 Dec","7am to 2pm, deliveries until 3pm"],["Fri 25 to Sun 27 Dec","Closed"],["Mon 28 to Wed 30 Dec","9am to 3pm"],["Fri 1 Jan","Closed"]],
+bt:"Flowers for your office",bx:"Weekly flowers for offices and venues start again in January. Ask us for a quote.",
+ft:"Order flowers",fl:"Choose an item and a delivery day. We'll email to confirm the address and card message.",opts:["Native wreath","Table centrepiece","Christmas bouquet","Wreath workshop","Office flowers"],dates:["Before 23 Dec","Thu 24 Dec","After Christmas"],
+addr:"17 Example Lane, Sydney NSW",ph:"02 5550 1200",em:"orders@wildfern.example"},
+{id:"venue",art:"venue",name:"The Foundry Rooms",kind:"Events venue and function rooms",disp:"Syne,sans-serif",dw:800,c1:"#3b1f6b",c2:"#28144b",acc:"#ffd23f",onacc:K,txtc:"light-dark(#3b1f6b,#c8b2f5)",
+h1:"End-of-year parties, sorted",sub:"Three function rooms for 20 to 250 guests, with food, drinks and a dance floor. A few December dates are left, and 2027 bookings are open.",cta:"Check a date",
+strip:["Rooms for 20 to 250","Packages from $75 a head","Last December dates left"],
+ot:"Book your 2027 event before January",ox:"Confirm any 2027 date before 31 December and room hire is free.",ob:"Hold a date",
+st:"Rooms and packages",items:[["The Loft","Up to 60 guests","A private bar, lounge seating and a city view."],["The Main Hall","Up to 250 guests","Stage, lighting rig and a dance floor."],["Party package","From $75 a head","Four hours of canapés, drinks and a DJ."],["Seated dinner","From $110 a head","Three courses with matched drinks."]],
+ht:"Holiday office hours",hours:[["Mon 21 to Wed 23 Dec","9am to 5pm"],["Thu 24 Dec to Sun 3 Jan","Office closed, events still running"],["Mon 4 Jan","9am to 5pm"]],
+bt:"Planning ahead?",bx:"Our events team can walk you through the rooms in person or by video call, any weekday.",
+ft:"Check a date",fl:"Tell us the date, guest count and kind of event. We'll reply with availability and a quote.",opts:["Christmas party","Corporate event","Wedding or birthday","Product launch","Something else"],dates:["December 2026","January to March 2027","Later in 2027"],
+addr:"200 Example Road, Sydney NSW",ph:"02 5550 1300",em:"events@foundryrooms.example"}];
 
 const FX={
 dental:{lay:"rev",fx:"bubbles",cd:["The clinic closes for the break in","2026-12-24T12:00:00+11:00"],ic:"+"},
@@ -285,7 +369,13 @@ trades:{lay:"",fx:"snow",cd:["Christmas Day is in","2026-12-25T00:00:00+11:00"],
 cafe:{lay:"rev",fx:"dust",cd:["Christmas pre-orders close in","2026-12-19T23:59:00+11:00"],badge:"PRE-ORDER · PICKUP 22 TO 24 DEC · ",ic:"✦"},
 medspa:{lay:"",fx:"bokeh",cd:["Christmas Day is in","2026-12-25T00:00:00+11:00"],blobs:1,ic:"✿"},
 law:{lay:"",fx:"gold",cd:["The office closes for the break in","2026-12-23T17:00:00+11:00"],type:1,ic:"§"},
-shop:{lay:"",fx:"confetti",cd:["The Sydney standard delivery cut-off is in","2026-12-18T23:59:00+11:00"],lights:1,flip:1,ic:"♥"}
+shop:{lay:"",fx:"confetti",cd:["The Sydney standard delivery cut-off is in","2026-12-18T23:59:00+11:00"],lights:1,flip:1,ic:"♥"},
+attraction:{lay:"rev",fx:"leaves",cd:["The summer holiday program starts in","2026-12-26T09:00:00+11:00"],ic:"☀"},
+restaurant:{lay:"",fx:"embers",cd:["Christmas lunch is in","2026-12-25T12:00:00+11:00"],marq:["Glazed ham","Roast turkey","King prawns","Pavlova","Plum pudding","Bubbles"],ic:"✦"},
+stay:{lay:"rev",fx:"stars",cd:["New Year's Eve is in","2026-12-31T20:00:00+11:00"],ic:"☾"},
+salon:{lay:"center",fx:"glitter",cd:["The last appointments before Christmas end in","2026-12-24T15:00:00+11:00"],ic:"✂"},
+florist:{lay:"rev",fx:"petals",cd:["Christmas Eve delivery orders close in","2026-12-23T12:00:00+11:00"],blobs:1,ic:"❀"},
+venue:{lay:"center",fx:"fireworks",cd:["The new year starts in","2027-01-01T00:00:00+11:00"],lights:1,ic:"★"}
 };
 const RM=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -297,10 +387,10 @@ function cleanup(){kill.forEach(f=>{try{f()}catch(e){}});kill=[];}
 /* particles */
 function particles(cv,mode,d){
 if(RM()||!cv.getContext)return;
-const x=cv.getContext("2d");let w=0,h=0,P=[],raf=0,on=true,dpr=Math.min(devicePixelRatio||1,2);
+const x=cv.getContext("2d");let w=0,h=0,P=[],raf=0,on=true,dpr=Math.min(devicePixelRatio||1,2),fr=0,bc={t:-999};
 const cols=[d?d.acc:"#ffd23f","#ffffff",d?d.c2:"#c21d32","#7ee0ff","#ff8fa3"];
 const R=(a,b)=>a+Math.random()*(b-a);
-function mk(init){const p={x:R(0,w),y:init?R(0,h):(mode==="bubbles"||mode==="sparks"?h+10:-10)};
+function mk(init){const p={x:R(0,w),y:init?R(0,h):(mode==="bubbles"||mode==="sparks"||mode==="embers"?h+10:-10)};
 if(mode==="snow")Object.assign(p,{r:R(1,3.4),vy:R(.4,1.3),vx:R(-.3,.3),a:R(.5,.95)});
 else if(mode==="bubbles")Object.assign(p,{r:R(3,11),vy:-R(.3,1),vx:R(-.2,.2),a:R(.25,.5)});
 else if(mode==="sparks")Object.assign(p,{r:R(1,2.6),vy:-R(.8,2.4),vx:R(-.5,.5),a:R(.6,1),c:Math.random()<.6?cols[0]:"#ff9a3c"});
@@ -308,16 +398,24 @@ else if(mode==="dust")Object.assign(p,{r:R(.8,2),vy:R(.15,.5),vx:R(-.15,.15),a:R
 else if(mode==="bokeh")Object.assign(p,{r:R(14,44),vy:-R(.08,.3),vx:R(-.15,.15),a:R(.06,.16)});
 else if(mode==="gold")Object.assign(p,{r:R(.8,2.2),vy:R(-.1,.1),vx:R(-.1,.1),a:0,t:R(0,6.3),s:R(.01,.04),c:cols[0]});
 else if(mode==="confetti")Object.assign(p,{r:R(4,8),vy:R(.8,2),vx:R(-.6,.6),a:1,rot:R(0,6.3),vr:R(-.1,.1),c:cols[Math.floor(R(0,cols.length))]});
+else if(mode==="petals"||mode==="leaves"){const pc=mode==="petals"?["#ff8fa3","#ffffff","#ffc2d1",cols[0]]:["#a7c957","#ffffff","#6a994e",cols[0]];Object.assign(p,{r:R(4,8),vy:R(.5,1.3),vx:R(-.4,.4),a:R(.6,.95),rot:R(0,6.3),vr:R(-.04,.04),c:pc[Math.floor(R(0,pc.length))]});}
+else if(mode==="embers")Object.assign(p,{r:R(1.4,3.4),vy:-R(.3,1),vx:R(-.3,.3),a:R(.4,.9),c:["#ff9a3c","#ffd166",cols[0]][Math.floor(R(0,3))]});
+else if(mode==="stars")Object.assign(p,{r:R(.6,1.8),vy:0,vx:0,a:0,t:R(0,6.3),s:R(.01,.04),c:"#ffffff"});
+else if(mode==="glitter")Object.assign(p,{r:R(2,4),vy:R(.4,1.1),vx:R(-.3,.3),a:1,rot:R(0,6.3),vr:R(-.12,.12),t:R(0,6.3),s:R(.05,.12),c:[cols[0],"#ffffff","#f7a1ff","#7ee0ff"][Math.floor(R(0,4))]});
+else if(mode==="fireworks"){if(fr-bc.t>40||!bc.c)bc={x:R(w*.12,w*.88),y:R(h*.1,h*.5),t:fr,c:[cols[0],"#ff8fa3","#7ee0ff","#80ed99"][Math.floor(R(0,4))]};const an=R(0,6.3),sp=R(.6,2.8),ml=R(55,95);Object.assign(p,{x:bc.x,y:bc.y,vx:Math.cos(an)*sp,vy:Math.sin(an)*sp,r:R(1.2,2.4),a:1,ml,life:init?R(0,ml):ml,c:Math.random()<.75?bc.c:"#ffffff"});}
 p.ph=R(0,6.3);return p;}
 function size(){const b=cv.getBoundingClientRect();w=b.width;h=b.height;cv.width=w*dpr;cv.height=h*dpr;x.setTransform(dpr,0,0,dpr,0,0);
-const n=Math.round(Math.min(mode==="bokeh"?22:mode==="confetti"?70:130,w*h/(mode==="bokeh"?40000:7000)));P=Array.from({length:n},()=>mk(true));}
-function tick(){x.clearRect(0,0,w,h);
-for(let i=0;i<P.length;i++){const p=P[i];p.ph+=.02;p.x+=p.vx+Math.sin(p.ph)*(mode==="snow"||mode==="confetti"?.4:.15);p.y+=p.vy;
-if(mode==="gold"){p.t+=p.s;p.a=(Math.sin(p.t)+1)/2*.8;}
+const n=Math.round(Math.min(mode==="bokeh"?22:mode==="confetti"||mode==="petals"||mode==="leaves"?60:mode==="fireworks"?170:130,w*h/(mode==="bokeh"?40000:mode==="fireworks"?4500:7000)));P=Array.from({length:n},()=>mk(true));}
+function tick(){x.clearRect(0,0,w,h);fr++;
+for(let i=0;i<P.length;i++){const p=P[i];p.ph+=.02;p.x+=p.vx+Math.sin(p.ph)*(mode==="snow"||mode==="confetti"||mode==="petals"||mode==="leaves"?.4:mode==="fireworks"||mode==="stars"?0:.15);p.y+=p.vy;
+if(mode==="gold"||mode==="stars"){p.t+=p.s;p.a=(Math.sin(p.t)+1)/2*(mode==="stars"?.95:.8);}
+if(mode==="glitter"){p.t+=p.s;p.a=.35+(Math.sin(p.t)+1)/2*.65;}
+if(mode==="fireworks"){p.vy+=.025;p.vx*=.99;p.life--;p.a=Math.max(0,p.life/p.ml);if(p.life<=0){P[i]=mk(false);continue;}}
 if(p.y>h+20||p.y<-20||p.x<-30||p.x>w+30){P[i]=mk(false);continue;}
 x.globalAlpha=p.a;
 if(mode==="bubbles"){x.strokeStyle="#fff";x.lineWidth=1.5;x.beginPath();x.arc(p.x,p.y,p.r,0,6.3);x.stroke();x.fillStyle="#fff";x.globalAlpha=p.a*.6;x.beginPath();x.arc(p.x-p.r*.35,p.y-p.r*.35,p.r*.22,0,6.3);x.fill();}
-else if(mode==="confetti"){p.rot+=p.vr;x.save();x.translate(p.x,p.y);x.rotate(p.rot);x.scale(1,Math.abs(Math.sin(p.ph*2)));x.fillStyle=p.c;x.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);x.restore();}
+else if(mode==="petals"||mode==="leaves"){p.rot+=p.vr;x.save();x.translate(p.x,p.y);x.rotate(p.rot+Math.sin(p.ph)*.6);x.fillStyle=p.c;x.beginPath();x.ellipse(0,0,p.r,p.r*.5,0,0,6.3);x.fill();x.restore();}
+else if(mode==="confetti"||mode==="glitter"){p.rot+=p.vr;x.save();x.translate(p.x,p.y);x.rotate(p.rot);x.scale(1,Math.abs(Math.sin(p.ph*2)));x.fillStyle=p.c;x.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);x.restore();}
 else{x.fillStyle=p.c||"#fff";x.beginPath();x.arc(p.x,p.y,p.r,0,6.3);x.fill();}}
 x.globalAlpha=1;raf=on?requestAnimationFrame(tick):0;}
 const ro=new ResizeObserver(size);ro.observe(cv);size();
@@ -352,7 +450,7 @@ const lightsSvg=()=>{let s="";const c=["#ff4d6d","#ffd23f","#4cc9f0","#80ed99","
 
 function index(){cleanup();
 document.title="Christmas website demos";
-app.innerHTML=`<header class="ixhead"><canvas aria-hidden="true"></canvas><div class="wrap"><h1>${words("Christmas website demos",0)}</h1><p class="rv">Seven sample one-page sites for local businesses. Each has its own look and motion, a live countdown, holiday hours, a Christmas offer, services with prices and a January booking form. Every business here is made up.</p></div></header>${lightsSvg()}
+app.innerHTML=`<header class="ixhead"><canvas aria-hidden="true"></canvas><div class="wrap"><h1>${words("Christmas website demos",0)}</h1><p class="rv">Thirteen sample one-page sites for local businesses. Each has its own look and motion, a live countdown, holiday hours, a Christmas offer, services with prices and a January booking form. Every business here is made up.</p></div></header>${lightsSvg()}
 <div class="wrap tiles">${D.map((d,i)=>`<a class="tile rv" style="${vars(d)};transition-delay:${i*.07}s" href="#${d.id}"><div class="art">${art[d.art](d.acc)}</div><div class="t"><div class="k">${esc(d.kind)}</div><h2>${esc(d.name)}</h2><div class="g">Open the demo <span aria-hidden="true">→</span></div></div></a>`).join("")}</div>`;
 particles(app.querySelector(".ixhead canvas"),"snow");reveals(app);}
 
