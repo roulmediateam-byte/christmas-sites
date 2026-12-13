@@ -352,7 +352,7 @@ const lightsSvg=()=>{let s="";const c=["#ff4d6d","#ffd23f","#4cc9f0","#80ed99","
 
 function index(){cleanup();
 document.title="Christmas website demos";
-app.innerHTML=`<header class="ixhead"><canvas aria-hidden="true"></canvas><div class="wrap"><h1>${words("Christmas website demos",0)}</h1><p class="rv">Seven sample one-page sites, one for each kind of business we're pitching. Each has its own look and motion, a live countdown, holiday hours, a Christmas offer, services with prices and a January booking form. Every business here is made up.</p></div></header>${lightsSvg()}
+app.innerHTML=`<header class="ixhead"><canvas aria-hidden="true"></canvas><div class="wrap"><h1>${words("Christmas website demos",0)}</h1><p class="rv">Seven sample one-page sites for local businesses. Each has its own look and motion, a live countdown, holiday hours, a Christmas offer, services with prices and a January booking form. Every business here is made up.</p></div></header>${lightsSvg()}
 <div class="wrap tiles">${D.map((d,i)=>`<a class="tile rv" style="${vars(d)};transition-delay:${i*.07}s" href="#${d.id}"><div class="art">${art[d.art](d.acc)}</div><div class="t"><div class="k">${esc(d.kind)}</div><h2>${esc(d.name)}</h2><div class="g">Open the demo <span aria-hidden="true">→</span></div></div></a>`).join("")}</div>`;
 particles(app.querySelector(".ixhead canvas"),"snow");reveals(app);}
 
