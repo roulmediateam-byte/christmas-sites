@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas website demos</title>
+<meta name="description" content="Seven animated sample one-page Christmas websites for made-up local businesses: a dental clinic, a strength gym, an air-con and electrical tradie, a bakery café, a skin clinic, a law firm and an online gift shop. Each has its own look with falling snow, bubbles, confetti or steam, a live countdown, scroll reveals, holiday hours, a seasonal offer, services with prices and a January booking form.">
+<meta property="og:title" content="Christmas website demos">
+<meta property="og:description" content="Seven sample one-page Christmas websites for local businesses, each with its own animated look.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#18181b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Bebas+Neue&family=Archivo+Black&family=Young+Serif&family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Libre+Baskerville:wght@700&family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121214);--ink:light-dark(#18181b,#f1f1f3);--soft:light-dark(#f6f6f7,#1c1c20);--line:light-dark(#e4e4e7,#2e2e34);--muted:light-dark(#5b5b63,#b4b4bd)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+h1,h2,h3{margin:0;line-height:1.04;font-weight:var(--dw,400);font-family:var(--disp)}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px;position:relative}
+.demo{background:#18181b;color:#f1f1f3;font-size:13.5px;text-align:center;padding:8px 16px}
+.demo a{color:#fff;font-weight:600}
+nav{position:sticky;top:0;z-index:20;background:var(--c1);color:#fff;transition:box-shadow .3s}
+nav.sh{box-shadow:0 8px 24px rgba(0,0,0,.25)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:62px;flex-wrap:wrap}
+nav b{font-family:var(--disp);font-weight:var(--dw);font-size:24px;margin-right:auto;line-height:1.1}
+nav a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 0;position:relative}
+nav a:not(.cta)::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;background:var(--acc);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+nav a:not(.cta):hover::after{transform:scaleX(1)}
+.btn,nav a.cta{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid currentColor;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s;cursor:pointer}
+nav a.cta{min-height:44px;background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+.btn.a{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+.btn:hover,nav a.cta:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.25)}
+.btn:active,nav a.cta:active,button:active{transform:scale(.96)}
+.rip{position:absolute;border-radius:50%;background:currentColor;opacity:.3;transform:scale(0);animation:rip .6s ease-out forwards;pointer-events:none}
+@keyframes rip{to{transform:scale(4);opacity:0}}
+.hero{background:var(--c1);color:#fff;position:relative;overflow:hidden;isolation:isolate}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:52px 60px}
+.hero.rev .wrap>div:first-child{order:2}
+.hero.center .wrap{grid-template-columns:minmax(0,1fr);text-align:center;justify-items:center}
+.hero.center p{margin-inline:auto}
+.hero h1{font-size:clamp(42px,6.4vw,72px)}
+.hero p{font-size:18px;max-width:34em;opacity:.95}
+.kind{font-weight:600;font-size:14px;opacity:.85;margin-bottom:10px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero.center .btns{justify-content:center}
+.hero svg.art{width:100%;height:auto;max-height:420px;overflow:visible}
+.w{display:inline-block;opacity:0;transform:translateY(.5em);animation:wup .7s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes wup{to{opacity:1;transform:none}}
+.cd{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap;align-items:center}
+.hero.center .cd{justify-content:center}
+.cd .u{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:8px 12px;min-width:64px;text-align:center;backdrop-filter:blur(4px)}
+.cd .u b{display:block;font:800 26px/1.1 Outfit,sans-serif;font-variant-numeric:tabular-nums}
+.cd .u span{font-size:12px;opacity:.85}
+.cd .l{font-weight:600;font-size:14px;width:100%}
+.strip{background:var(--acc);color:var(--onacc);overflow:hidden}
+.strip .wrap{display:flex;gap:16px 32px;flex-wrap:wrap;justify-content:space-between;padding-block:16px;font-weight:600}
+.marq{background:#151515;color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font:400 28px/1 "Bebas Neue",sans-serif;letter-spacing:.02em}
+.marq div{display:inline-block;animation:marq 22s linear infinite;padding-right:40px}
+.marq i{color:var(--acc);font-style:normal;padding:0 18px}
+@keyframes marq{to{transform:translateX(-100%)}}
+section{padding-block:64px;position:relative}
+section h2{font-size:clamp(32px,4.6vw,48px);margin-bottom:10px}
+.lead{color:var(--muted);max-width:40em;margin:0 0 26px}
+.offer{background:var(--c2);color:#fff;overflow:hidden}
+.offer .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;padding-block:44px}
+.offer p{margin:6px 0 0;font-size:18px;max-width:38em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:6px;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s;transform-style:preserve-3d;will-change:transform}
+.card:hover{box-shadow:0 18px 40px rgba(0,0,0,.16);border-color:var(--acc)}
+.card h3{font-size:22px;font-family:Outfit,sans-serif;font-weight:800}
+.card .p{font-weight:800;color:var(--txtc)}
+.card .d{color:var(--muted);font-size:15px}
+.card .ic{width:44px;height:44px;border-radius:12px;background:var(--c1);display:grid;place-items:center;color:#fff;font-weight:800;margin-bottom:6px;transition:transform .4s}
+.card:hover .ic{transform:rotate(-8deg) scale(1.1)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);position:relative}
+.row b{font-weight:600}
+.row span{text-align:right}
+.row.closed span{color:var(--txtc);font-weight:600}
+.row::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--c1);transform:scaleX(0);transform-origin:left;transition:transform .8s ease}
+.in .row::after,.row.in::after{transform:scaleX(1)}
+.box{background:var(--c1);color:#fff;border-radius:18px;padding:28px;align-self:start;position:relative;overflow:hidden}
+.box h3{font-size:28px;margin-bottom:8px}
+.box::before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:var(--acc);opacity:.18;right:-50px;top:-50px;animation:pulse 4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.25)}}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;position:relative}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.full{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;min-height:46px;transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--c1);box-shadow:0 0 0 4px color-mix(in srgb,var(--c1) 25%,transparent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.bad{animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+button{font:inherit;font-weight:800;min-height:52px;border:0;border-radius:999px;background:var(--c1);color:#fff;cursor:pointer;position:relative;overflow:hidden;transition:transform .2s}
+button .sp{display:none;width:20px;height:20px;border:3px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite;vertical-align:middle}
+button.busy .sp{display:inline-block}button.busy .t{display:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ok{grid-column:1/-1;display:none;align-items:center;gap:14px;padding:16px;border-radius:14px;background:var(--soft);border:1.5px solid var(--c1);font-weight:600}
+.ok.on{display:flex;animation:pop .5s cubic-bezier(.2,1.4,.4,1)}
+.ok svg{flex:none;width:40px;height:40px}
+.ok path{stroke-dasharray:40;stroke-dashoffset:40;animation:draw .6s .2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{from{transform:scale(.8);opacity:0}}
+.err{grid-column:1/-1;margin:0;color:var(--txtc);font-weight:600;min-height:1em}
+.formsec{background:var(--soft);border-block:1px solid var(--line)}
+footer{background:var(--c1);color:#fff;padding-block:36px}
+footer .wrap{display:flex;gap:28px;flex-wrap:wrap;justify-content:space-between}
+footer b{font-family:var(--disp);font-weight:var(--dw);font-size:24px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.badge{position:absolute;width:130px;height:130px;right:6%;top:16%;animation:spin 14s linear infinite;z-index:2}
+.badge text{font:700 13px Outfit,sans-serif;letter-spacing:.12em;fill:#fff}
+.lights{height:26px;position:relative;background:var(--c2,#18181b);overflow:hidden}
+.lights svg{width:100%;height:26px;display:block}
+.lights circle{animation:tw 1.6s ease-in-out infinite}
+@keyframes tw{50%{opacity:.25}}
+.blob{position:absolute;border-radius:50%;filter:blur(50px);opacity:.55;z-index:-1;animation:blob 14s ease-in-out infinite alternate}
+@keyframes blob{50%{transform:translate(40px,-30px) scale(1.2)}100%{transform:translate(-30px,20px) scale(.9)}}
+.shim{background:linear-gradient(100deg,#fff 30%,var(--acc2,#ffd9e2) 50%,#fff 70%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shim 5s linear infinite}
+@keyframes shim{to{background-position:-300% 0}}
+.big{font:800 clamp(64px,12vw,120px)/1 Outfit,sans-serif;font-variant-numeric:tabular-nums}
+.temp{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center}
+.flip{display:inline-grid;perspective:600px}
+.flip .pg{grid-area:1/1;background:#fff;color:#18181b;border-radius:14px;width:150px;padding:16px;text-align:center;box-shadow:0 12px 28px rgba(0,0,0,.25);backface-visibility:hidden;transform-origin:top;transition:transform 1s cubic-bezier(.6,0,.3,1)}
+.flip .pg b{display:block;font:800 64px/1 Outfit,sans-serif}
+.flip .pg small{font-weight:800;letter-spacing:.1em;color:var(--c1)}
+.flip.go .pg.dec{transform:rotateX(-110deg)}
+.typed::after{content:"|";animation:blink 1s steps(1) infinite;margin-left:2px}
+@keyframes blink{50%{opacity:0}}
+.slant{clip-path:polygon(0 0,100% 4vw,100% 100%,0 calc(100% - 4vw));padding-block:calc(64px + 4vw)}
+.bob{animation:bob 3.5s ease-in-out infinite;transform-origin:center}
+@keyframes bob{50%{transform:translateY(-14px)}}
+.swing{animation:swing 2.4s ease-in-out infinite;transform-origin:200px 20px}
+@keyframes swing{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(12deg)}}
+.sway{animation:sway 4s ease-in-out infinite;transform-origin:300px 320px}
+@keyframes sway{50%{transform:rotate(5deg)}}
+.tws{animation:tw 1.8s ease-in-out infinite}
+.steam{animation:steam 3s ease-in-out infinite}
+.steam:nth-of-type(2){animation-delay:1s}
+@keyframes steam{0%{opacity:0;transform:translateY(10px)}50%{opacity:.9}100%{opacity:0;transform:translateY(-24px)}}
+.lid{animation:lid 2.6s ease-in-out infinite;transform-origin:90px 150px}
+@keyframes lid{0%,60%,100%{transform:none}70%{transform:translateY(-22px) rotate(-6deg)}80%{transform:translateY(-6px)}}
+.fan{animation:flow 1.4s linear infinite;stroke-dasharray:8 10}
+@keyframes flow{to{stroke-dashoffset:-36}}
+.cart{position:fixed;right:16px;bottom:16px;z-index:30;background:var(--c1);color:#fff;border-radius:999px;padding:12px 18px;font-weight:800;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.cart.bump{animation:pop .4s}
+.flipc{perspective:900px;min-height:230px}
+.flipc .in2{position:relative;height:100%;min-height:230px;transition:transform .7s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.flipc:hover .in2,.flipc:focus-within .in2{transform:rotateY(180deg)}
+.flipc .fa,.flipc .fb{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flipc .fb{transform:rotateY(180deg);background:var(--c1);color:#fff;border-color:var(--c1);justify-content:center;align-items:flex-start}
+.flipc .fb .p{color:#fff}
+.note{color:var(--muted);font-size:14px}
+.card.tl.in{transition:transform .2s ease-out,box-shadow .35s,border-color .35s,opacity .8s}
+.tile.rv{transition:opacity .8s,transform .6s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.t-medspa .hero h1{animation:fadein 1.2s ease both}@keyframes fadein{from{opacity:0;letter-spacing:.06em}}
+/* index */
+.ixhead{background:#18181b;color:#fff;position:relative;overflow:hidden;isolation:isolate}
+.ixhead canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.ixhead .wrap{padding-block:60px 54px}
+.ixhead h1{font-family:Outfit,sans-serif;font-weight:800;font-size:clamp(40px,6.5vw,68px)}
+.ixhead p{font-size:18px;max-width:42em;opacity:.9}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;padding-block:40px 64px}
+.tile{display:grid;grid-template-rows:180px auto;border-radius:18px;overflow:hidden;text-decoration:none;border:1px solid var(--line);background:var(--soft);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.tile:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.18)}
+.tile .art{background:var(--c1);display:grid;place-items:center;padding:14px}
+.tile .art svg{height:150px;width:auto;transition:transform .5s cubic-bezier(.2,1.4,.4,1)}
+.tile:hover .art svg{transform:scale(1.08) rotate(-3deg)}
+.tile .t{padding:16px 18px 20px}
+.tile h2{font-family:var(--disp);font-weight:var(--dw);font-size:28px;line-height:1.1}
+.tile .k{font-weight:600;color:var(--muted);font-size:14px}
+.tile .g{margin-top:8px;font-weight:800;display:inline-flex;gap:6px}
+.tile .g span{transition:transform .3s}.tile:hover .g span{transform:translateX(5px)}
+/* themes */
+.t-gym .hero h1{font-size:clamp(64px,12vw,150px);line-height:.9;letter-spacing:.01em}
+.t-gym .card{border-radius:4px;border-left:6px solid var(--c1)}
+.t-gym .btn,.t-gym nav a.cta,.t-gym button{border-radius:4px;transform:skewX(-6deg)}
+.t-gym .btn:hover{transform:skewX(-6deg) translateY(-2px)}
+.t-gym .offer{background:#151515}
+.t-law .hero{background:var(--c1)}
+.t-law .hero h1{font-size:clamp(36px,5.2vw,58px)}
+.t-law .card{border-radius:2px;border:0;border-top:3px solid var(--acc);background:transparent;padding-inline:0}
+.t-law .btn,.t-law nav a.cta,.t-law button{border-radius:4px}
+.t-medspa .card,.t-medspa .box{border-radius:28px}
+.t-medspa .hero h1{font-style:italic;font-size:clamp(48px,7vw,84px)}
+.t-shop .card{border-radius:20px}
+.t-shop .hero h1{font-size:clamp(42px,6.2vw,70px)}
+.t-cafe .card{border-radius:6px;transform:rotate(var(--r,0deg))}
+.t-cafe .card:hover{transform:rotate(0) translateY(-4px)}
+.t-trades .card{border-radius:10px}
+@media(max-width:820px){.hero .wrap,.two,.offer .wrap,.temp{grid-template-columns:minmax(0,1fr)}.hero.rev .wrap>div:first-child{order:0}nav a:not(.cta):not(.all){display:none}form{grid-template-columns:minmax(0,1fr)}.badge{width:96px;height:96px;top:auto;bottom:12px;right:12px}.slant{clip-path:none;padding-block:64px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.w{opacity:1!important;transform:none!important}.marq div{transform:none}}
+</style>
+</head>
+<body>
+<div id="app"><p style="padding:40px 20px">Loading the demos.</p></div>
+<script>
+{
+const W="#ffffff",K="#18181b";
+const star=(x,y,s,c,dl)=>`<path class="tws" style="animation-delay:${dl}s" d="M${x} ${y-s}L${x+s*.22} ${y-s*.22}L${x+s} ${y}L${x+s*.22} ${y+s*.22}L${x} ${y+s}L${x-s*.22} ${y+s*.22}L${x-s} ${y}L${x-s*.22} ${y-s*.22}Z" fill="${c}"/>`;
+const hat=(x,y,r)=>`<g transform="translate(${x} ${y}) rotate(${r})"><path d="M-46 0Q-10-70 50-40L40 4Z" fill="#e63946"/><rect x="-52" y="-4" width="100" height="18" rx="9" fill="${W}"/><circle cx="54" cy="-42" r="12" fill="${W}"/></g>`;
+const art={
+dental:a=>`<svg class="art" viewBox="0 0 400 360" role="img" aria-label="A smiling tooth in a Santa hat, with sparkles"><ellipse cx="200" cy="336" rx="120" ry="14" fill="#000" opacity=".15"/><g class="bob"><path d="M110 100c30-40 70-30 90-14 20-16 60-26 90 14 26 36 10 96-8 140-12 30-14 86-36 86-24 0-20-70-46-70s-22 70-46 70c-22 0-24-56-36-86-18-44-34-104-8-140z" fill="${W}"/><circle cx="170" cy="150" r="10" fill="${K}"/><circle cx="230" cy="150" r="10" fill="${K}"/><path d="M168 186q32 26 64 0" fill="none" stroke="${K}" stroke-width="8" stroke-linecap="round"/><circle cx="150" cy="178" r="10" fill="#ff8fa3" opacity=".6"/><circle cx="250" cy="178" r="10" fill="#ff8fa3" opacity=".6"/>${hat(210,82,-14)}</g>${star(70,90,18,a,0)}${star(340,70,14,a,.6)}${star(330,230,20,a,1.1)}${star(60,250,12,W,.3)}${star(300,140,9,W,1.4)}</svg>`,
+gym:a=>`<svg class="art" viewBox="0 0 400 300" role="img" aria-label="A kettlebell in a Santa hat swinging on a chain"><path d="M200 0v20" stroke="${W}" stroke-width="6" opacity=".6"/><g class="swing"><path d="M200 20v40" stroke="${W}" stroke-width="6"/><path d="M150 130a50 50 0 1 1 100 0" fill="none" stroke="${K}" stroke-width="26"/><circle cx="200" cy="200" r="82" fill="${K}"/><text x="200" y="220" text-anchor="middle" font-family="Bebas Neue,sans-serif" font-size="56" fill="${a}">24 KG</text>${hat(200,70,10)}</g>${star(70,80,16,a,0)}${star(330,60,12,a,.7)}${star(340,220,18,W,1.2)}</svg>`,
+trades:a=>`<svg class="art" viewBox="0 0 400 360" role="img" aria-label="An air conditioner blowing cool air, with a thermometer"><rect x="40" y="50" width="300" height="110" rx="18" fill="${W}"/><rect x="70" y="128" width="240" height="12" rx="6" fill="${K}" opacity=".25"/><circle cx="306" cy="82" r="8" fill="${a}" class="tws"/><g fill="none" stroke="${W}" stroke-width="6" stroke-linecap="round" opacity=".85"><path class="fan" d="M90 172q-10 50 20 100"/><path class="fan" style="animation-delay:-.4s" d="M150 172q-6 60 10 120"/><path class="fan" style="animation-delay:-.8s" d="M210 172q6 60-10 120"/><path class="fan" style="animation-delay:-1.1s" d="M270 172q10 50-20 100"/></g><g transform="translate(350 150)"><rect x="-14" y="0" width="28" height="150" rx="14" fill="${W}"/><circle cx="0" cy="160" r="24" fill="${W}"/><circle cx="0" cy="160" r="15" fill="${a}"/><rect x="-6" y="60" width="12" height="100" rx="6" fill="${a}"><animate attributeName="y" values="20;80;20" dur="6s" repeatCount="indefinite"/><animate attributeName="height" values="140;80;140" dur="6s" repeatCount="indefinite"/></rect></g>${hat(300,56,18)}</svg>`,
+cafe:a=>`<svg class="art" viewBox="0 0 400 360" role="img" aria-label="A steaming coffee cup beside a mince pie"><ellipse cx="200" cy="332" rx="160" ry="16" fill="#000" opacity=".18"/><g fill="none" stroke="${W}" stroke-width="7" stroke-linecap="round" opacity=".8"><path class="steam" d="M120 130q-16-24 0-48t0-48"/><path class="steam" d="M160 130q-16-24 0-48t0-48"/><path class="steam" style="animation-delay:2s" d="M200 130q-16-24 0-48t0-48"/></g><path d="M80 150h160l-18 164H98z" fill="${W}"/><path d="M240 180a38 38 0 0 1 0 76" fill="none" stroke="${W}" stroke-width="16"/><rect x="96" y="200" width="128" height="34" fill="${a}"/><g transform="translate(300 270)"><ellipse rx="74" ry="26" cy="30" fill="${a}"/><path d="M-74 30q0-56 74-56t74 56z" fill="#f6d7a7"/><g fill="#7a3b2a"><circle cx="-30" cy="6" r="6"/><circle cx="6" cy="-6" r="6"/><circle cx="36" cy="10" r="6"/></g>${star(0,-26,12,W,.4)}</g></svg>`,
+spa:a=>`<svg class="art" viewBox="0 0 400 360" role="img" aria-label="A serum bottle with a swaying eucalyptus sprig"><ellipse cx="200" cy="334" rx="140" ry="16" fill="#000" opacity=".15"/><g class="sway"><path d="M300 330Q296 200 250 70" fill="none" stroke="${W}" stroke-width="6"/>${[0,1,2,3,4,5].map(i=>`<ellipse cx="${i%2?286-i*8:316-i*8}" cy="${300-i*42}" rx="26" ry="16" fill="${W}" opacity=".85" transform="rotate(${i%2?-30:30} ${i%2?286-i*8:316-i*8} ${300-i*42})"/>`).join("")}</g><rect x="130" y="130" width="100" height="190" rx="22" fill="${W}"/><rect x="156" y="96" width="48" height="40" rx="8" fill="${a}"/><rect x="168" y="52" width="24" height="50" rx="10" fill="${W}"/><rect x="150" y="190" width="60" height="70" rx="10" fill="${a}" opacity=".6"/>${star(90,90,16,W,0)}${star(80,250,10,W,.8)}${star(250,60,12,W,1.3)}</svg>`,
+law:a=>`<svg class="art" viewBox="0 0 400 360" role="img" aria-label="A document and a calendar turned to January"><rect x="60" y="70" width="170" height="230" rx="12" fill="${W}"/><g stroke="${K}" stroke-width="8" stroke-linecap="round" opacity=".3"><path d="M90 120h110M90 150h110M90 180h80M90 210h100"/></g><path d="M100 262q20-26 40 0t40 0" fill="none" stroke="${a}" stroke-width="6" stroke-linecap="round" class="fan"/><rect x="200" y="140" width="150" height="150" rx="14" fill="${W}"/><rect x="200" y="140" width="150" height="42" rx="14" fill="${a}"/><text x="275" y="170" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="800" font-size="22" fill="${K}">JAN</text><text x="275" y="258" text-anchor="middle" font-family="Libre Baskerville,serif" font-weight="700" font-size="64" fill="${K}">11</text>${star(350,100,12,a,.5)}</svg>`,
+shop:a=>`<svg class="art" viewBox="0 0 400 360" role="img" aria-label="A wrapped gift box with a bouncing lid"><ellipse cx="200" cy="334" rx="150" ry="16" fill="#000" opacity=".18"/><rect x="96" y="170" width="208" height="150" rx="10" fill="${W}"/><rect x="186" y="170" width="28" height="150" fill="${a}"/><g class="lid" style="transform-origin:200px 170px"><rect x="80" y="130" width="240" height="48" rx="10" fill="${W}"/><rect x="186" y="130" width="28" height="48" fill="${a}"/><path d="M200 130q-60-60-80-20t80 20q60-60 80-20t-80 20" fill="none" stroke="${a}" stroke-width="14" stroke-linejoin="round"/></g>${star(70,110,16,a,0)}${star(340,90,12,W,.5)}${star(350,250,18,a,1)}${star(50,270,10,W,1.4)}</svg>`
+};
+const D=[
+
+{id:"dental",art:"dental",name:"Wattle Lane Dental",kind:"Dental clinic",disp:"Outfit,sans-serif",dw:800,c1:"#0d6b86",c2:"#0a4f63",acc:"#ffd23f",onacc:K,txtc:"light-dark(#0d6b86,#7fd0e6)",
+h1:"Get your smile sorted before the new year",sub:"Check-ups, whitening and Invisalign consults. Book a January appointment now, before the diary fills.",cta:"Book for January",
+strip:["Open until Thu 24 Dec","Back Mon 4 Jan","Emergency line over the break"],
+ot:"Give a brighter smile this Christmas",ox:"Whitening gift vouchers from $150, emailed the same day you buy them.",ob:"Buy a voucher",
+st:"Treatments",items:[["Check-up and clean","$230","Exam, scale and clean, and X-rays if you need them."],["Take-home whitening","$450","Custom trays and gel, fitted in one visit."],["Invisalign consult","$95","Scan, plan and a clear price on the day."],["Emergency appointment","From $180","Same-day care for pain, swelling or a broken tooth."]],
+ht:"Christmas and New Year hours",hours:[["Mon 21 to Wed 23 Dec","8am to 6pm"],["Thu 24 Dec","8am to 12pm"],["Fri 25 Dec to Sun 3 Jan","Closed"],["Mon 4 Jan","8am to 6pm"]],
+bt:"Toothache over the break?",bx:"Call our emergency line, 02 5550 0101, and a dentist will call you back the same day.",
+ft:"Book a January appointment",fl:"Pick a treatment and a week that suits. We'll confirm a time by text.",opts:["Check-up and clean","Whitening","Invisalign consult","Something hurts"],dates:["Week of 4 Jan","Week of 11 Jan","Week of 18 Jan"],
+addr:"Shop 2, 14 Example Street, Sydney NSW",ph:"02 5550 0100",em:"hello@wattlelane.example"},
+{id:"gym",art:"gym",name:"Ironbark Strength Club",kind:"Gym and strength studio",disp:"Bebas Neue,sans-serif",dw:400,c1:"#c8302b",c2:"#8f1f1b",acc:"#ffe14d",onacc:K,txtc:"light-dark(#c8302b,#ff8a84)",
+h1:"Train through Christmas, start January strong",sub:"Small-group strength classes for every level. The holiday timetable is below, plus a New Year starter offer for anyone who joins in January.",cta:"Claim the starter offer",
+strip:["Open every day except 25 Dec and 1 Jan","New Year starter: 3 weeks for $49","Gift memberships available"],
+ot:"Gift a month of training",ox:"Gift cards for one month ($180) or ten classes ($220), sent by email with your message.",ob:"Buy a gift card",
+st:"Memberships",items:[["Unlimited classes","$59 a week","Every strength and conditioning class on the timetable."],["10-class pack","$220","Use it over three months, no lock-in."],["New Year starter","$49","Three weeks unlimited for new members who join in January."],["Personal training","$95 a session","One-on-one programming with a coach."]],
+ht:"Holiday timetable",hours:[["Mon 21 to Wed 23 Dec","6am to 8pm"],["Thu 24 Dec","6am to 12pm"],["Fri 25 Dec","Closed"],["Sat 26 and Mon 28 Dec","8am to 11am"],["Tue 29 to Thu 31 Dec","6am to 1pm"],["Fri 1 Jan","Closed"],["Sat 2 Jan","Full timetable"]],
+bt:"New Year starter",bx:"Join any time in January and get three weeks of unlimited classes for $49. No joining fee.",
+ft:"Claim the New Year starter",fl:"Tell us when you'd like to start and a coach will be in touch.",opts:["New Year starter","Gift card","Personal training","Just a question"],dates:["Before Christmas","Week of 4 Jan","Week of 11 Jan"],
+addr:"Unit 5, 30 Example Road, Sydney NSW",ph:"02 5550 0200",em:"coach@ironbark.example"},
+{id:"trades",art:"trades",name:"Southerly Air & Electrical",kind:"Air-con and electrical",disp:"Archivo Black,sans-serif",dw:400,c1:"#0b5fa5",c2:"#08457a",acc:"#ff8a1f",onacc:K,txtc:"light-dark(#0b5fa5,#8cc4ff)",
+h1:"Cool rooms by Christmas",sub:"Split-system installs, repairs and electrical work across Western Sydney. Emergency call-outs every day of the holidays.",cta:"Get a quote",
+strip:["Emergency call-outs 24 Dec to 3 Jan","Installs booked until Tue 22 Dec","Quotes back within one business day"],
+ot:"Book your January service now",ox:"Lock in a January service and clean at this year's price of $149 per unit.",ob:"Book a service",
+st:"Services",items:[["Split system install","From $1,890","Supply and standard back-to-back install, done in a day."],["Service and clean","$149 per unit","Filters, coils and a full performance check."],["Repairs","$120 call-out","Diagnosis on site and a fixed price before we start."],["Switchboards and safety switches","Quoted on site","Upgrades, new circuits and safety checks."]],
+ht:"Christmas and New Year hours",hours:[["Mon 21 to Wed 23 Dec","7am to 5pm"],["Thu 24 Dec","7am to 12pm"],["Fri 25 Dec to Sun 3 Jan","Emergency call-outs only"],["Mon 4 Jan","Full bookings resume"]],
+bt:"No cooling over the break?",bx:"Call 02 5550 0301 any day of the holidays. Emergency call-outs are $180 plus parts.",
+ft:"Get a quote",fl:"Tell us what you need. Quotes sent over the break are answered first thing on 4 January.",opts:["New air-con install","Air-con repair","Service and clean","Electrical job","Emergency"],dates:["As soon as possible","Week of 4 Jan","Later in January"],
+addr:"Servicing Western Sydney",ph:"02 5550 0300",em:"jobs@southerly.example"},
+{id:"cafe",art:"cafe",name:"Jacaranda Bakehouse",kind:"Bakery and café",disp:"Young Serif,serif",dw:400,c1:"#6a3a2b",c2:"#4d291e",acc:"#f4b942",onacc:K,txtc:"light-dark(#6a3a2b,#f0b49e)",
+h1:"Christmas baking, pre-ordered and ready",sub:"Fruit mince pies, puddings, pavlova bases and grazing boxes. Order by Saturday 19 December and pick up between 22 and 24 December.",cta:"Pre-order now",
+strip:["Pre-order by Sat 19 Dec","Pickup 22 to 24 Dec","Gift vouchers from $25"],
+ot:"Gift vouchers for coffee lovers",ox:"From $25, printed in store or emailed. Good for coffee, cakes and Christmas orders.",ob:"Buy a voucher",
+st:"The Christmas menu",items:[["Fruit mince pies","$28 for 6","Shortcrust pastry and fruit mince made in house."],["Christmas pudding","$45, serves 6","Steamed, wrapped and ready to reheat."],["Pavlova base","$22","Crisp outside, soft middle. Add your own fruit."],["Grazing box","$85, serves 8","Pastries, cheese, fruit and sweets for the office party."]],
+ht:"Christmas and New Year hours",hours:[["Mon 21 to Wed 23 Dec","6:30am to 4pm"],["Thu 24 Dec","6:30am to 2pm"],["Fri 25 to Mon 28 Dec","Closed"],["Tue 29 to Thu 31 Dec","7am to 2pm"],["Fri 1 Jan","Closed"],["Sat 2 Jan","Normal hours"]],
+bt:"New Year's Eve",bx:"We're open until 2pm on 31 December. Grazing boxes for NYE can be ordered until 28 December.",
+ft:"Pre-order for Christmas",fl:"Choose an item and a pickup day. We'll confirm by email.",opts:["Fruit mince pies","Christmas pudding","Pavlova base","Grazing box"],dates:["Tue 22 Dec","Wed 23 Dec","Thu 24 Dec"],
+addr:"7 Example Lane, Sydney NSW",ph:"02 5550 0400",em:"orders@jacaranda.example"},
+{id:"medspa",art:"spa",name:"Saltbush Skin Clinic",kind:"Skin and beauty clinic",disp:"Cormorant Garamond,serif",dw:600,c1:"#a8566a",c2:"#7f3d4f",acc:"#2b2730",onacc:"#ffffff",txtc:"light-dark(#a8566a,#f0a9ba)",
+h1:"Glow into the new year",sub:"Skin treatments by registered nurses. Christmas gift vouchers, holiday hours and January bookings, all in one place.",cta:"Book for January",
+strip:["Gift vouchers sent the same day","Closed 24 Dec to 3 Jan","January bookings open now"],
+ot:"Give a treatment this Christmas",ox:"Vouchers from $100 for any treatment, emailed with your own message. They still sell while we're closed.",ob:"Buy a voucher",
+st:"Treatments",items:[["Hydrating facial","$180","Cleanse, exfoliate and a deep hydration mask."],["LED light therapy","$90","Thirty minutes, good on its own or after a facial."],["Skin needling","$350","For texture and fine lines. Consult first."],["Skin consultation","$60","Redeemable against your first treatment."]],
+ht:"Christmas and New Year hours",hours:[["Mon 21 to Wed 23 Dec","9am to 7pm"],["Thu 24 Dec to Sun 3 Jan","Closed, vouchers still on sale"],["Mon 4 Jan","9am to 7pm"]],
+bt:"January glow package",bx:"Book a facial and LED together in January for $240.",
+ft:"Book for January",fl:"Choose a treatment and a week. We'll reply with times on our first day back.",opts:["Hydrating facial","LED light therapy","Skin needling","Consultation","Gift voucher"],dates:["Week of 4 Jan","Week of 11 Jan","Week of 18 Jan"],
+addr:"Level 1, 22 Example Street, Sydney NSW",ph:"02 5550 0500",em:"hello@saltbush.example"},
+{id:"law",art:"law",name:"Kellerman Pike Lawyers",kind:"Law firm and conveyancing",disp:"Libre Baskerville,serif",dw:700,c1:"#33285a",c2:"#241c42",acc:"#e8c547",onacc:K,txtc:"light-dark(#33285a,#c3b7f0)",
+h1:"Closed for the break, still taking enquiries",sub:"Conveyancing, wills and family law. Leave your details over the holidays and we'll call you in our first week back.",cta:"Send an enquiry",
+strip:["Office closed 24 Dec to 8 Jan","Calls returned from Mon 11 Jan","Fixed-fee conveyancing"],
+ot:"Buying or selling in January?",ox:"Fixed-fee conveyancing from $990 plus disbursements. Start the paperwork before the break.",ob:"Start your matter",
+st:"What we do",items:[["Conveyancing","From $990","Buying or selling, with one fixed fee quoted up front."],["Wills and powers of attorney","From $450","Drafted, explained and signed in one meeting."],["Family law first consult","$220","An hour with a solicitor and a plan for next steps."],["Commercial leases","Quoted","Review and negotiation for tenants and landlords."]],
+ht:"Christmas and New Year hours",hours:[["Mon 21 to Wed 23 Dec","9am to 5pm"],["Thu 24 Dec to Fri 8 Jan","Closed"],["Mon 11 Jan","9am to 5pm"]],
+bt:"Settling over the break?",bx:"Clients with settlements booked between 24 December and 8 January have a direct number for their solicitor.",
+ft:"Tell us about your matter",fl:"A solicitor reads every enquiry and calls you back from 11 January.",opts:["Buying a property","Selling a property","Will","Family law","Something else"],dates:["Week of 11 Jan","Week of 18 Jan","Later"],
+addr:"Suite 4, 60 Example Street, Sydney NSW",ph:"02 5550 0600",em:"enquiries@kellermanpike.example"},
+{id:"shop",art:"shop",name:"Gumleaf Goods",kind:"Online gift shop",disp:"Fredoka,sans-serif",dw:600,c1:"#c21d32",c2:"#8e1323",acc:"#ffcf4d",onacc:K,txtc:"light-dark(#c21d32,#ff8f9c)",
+h1:"Australian-made gifts, there by Christmas",sub:"Order before the cut-off for your area and it arrives in time. Gift cards arrive in minutes.",cta:"Shop the gift guide",
+strip:["Sydney cut-off Fri 18 Dec","Express until Mon 21 Dec","Gift cards delivered instantly"],
+ot:"Running late? Send a gift card",ox:"$25 to $200, emailed in minutes with your message, even on Christmas morning.",ob:"Buy a gift card",
+st:"The gift guide",items:[["Christmas hamper","$89","Shortbread, tea, jam and a candle in a reusable box."],["Candle trio","$59","Three small candles in native scents."],["Botanical print","$45","A4 print on recycled card, ready to frame."],["Gift card","$25 to $200","Emailed straight away with your own message."]],
+ht:"Delivery cut-offs",hours:[["Interstate standard","Order by Wed 16 Dec"],["Sydney standard","Order by Fri 18 Dec"],["Sydney express","Order by Mon 21 Dec"],["Gift cards","Any time"],["Shipping resumes","Mon 4 Jan"]],
+bt:"Gifts for your team",bx:"Ten or more hampers? Ask about a bulk price and a card with your logo.",
+ft:"Corporate and bulk orders",fl:"Tell us how many and when you need them. We'll send a quote by email.",opts:["10 to 24 hampers","25 or more","Custom branding","Something else"],dates:["Before Christmas","January","Later in 2027"],
+addr:"Online store, dispatching from Sydney",ph:"02 5550 0700",em:"hello@gumleaf.example"}];
+
+const FX={
+dental:{lay:"rev",fx:"bubbles",cd:["The clinic closes for the break in","2026-12-24T12:00:00+11:00"],ic:"+"},
+gym:{lay:"center",fx:"sparks",cd:["The New Year starter opens in","2027-01-01T00:00:00+11:00"],marq:["Strength","Conditioning","Barbell basics","Kettlebells","Mobility","Open gym"],ic:"×"},
+trades:{lay:"",fx:"snow",cd:["Christmas Day is in","2026-12-25T00:00:00+11:00"],ic:"⚡"},
+cafe:{lay:"rev",fx:"dust",cd:["Christmas pre-orders close in","2026-12-19T23:59:00+11:00"],badge:"PRE-ORDER · PICKUP 22 TO 24 DEC · ",ic:"✦"},
+medspa:{lay:"",fx:"bokeh",cd:["Christmas Day is in","2026-12-25T00:00:00+11:00"],blobs:1,ic:"✿"},
+law:{lay:"",fx:"gold",cd:["The office closes for the break in","2026-12-23T17:00:00+11:00"],type:1,ic:"§"},
+shop:{lay:"",fx:"confetti",cd:["The Sydney standard delivery cut-off is in","2026-12-18T23:59:00+11:00"],lights:1,flip:1,ic:"♥"}
+};
+const RM=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const vars=d=>`--c1:${d.c1};--c2:${d.c2};--acc:${d.acc};--onacc:${d.onacc};--txtc:${d.txtc};--disp:${d.disp};--dw:${d.dw}`;
+const app=document.getElementById("app");
+let kill=[];
+function cleanup(){kill.forEach(f=>{try{f()}catch(e){}});kill=[];}
+
+/* particles */
+function particles(cv,mode,d){
+if(RM()||!cv.getContext)return;
+const x=cv.getContext("2d");let w=0,h=0,P=[],raf=0,on=true,dpr=Math.min(devicePixelRatio||1,2);
+const cols=[d?d.acc:"#ffd23f","#ffffff",d?d.c2:"#c21d32","#7ee0ff","#ff8fa3"];
+const R=(a,b)=>a+Math.random()*(b-a);
+function mk(init){const p={x:R(0,w),y:init?R(0,h):(mode==="bubbles"||mode==="sparks"?h+10:-10)};
+if(mode==="snow")Object.assign(p,{r:R(1,3.4),vy:R(.4,1.3),vx:R(-.3,.3),a:R(.5,.95)});
+else if(mode==="bubbles")Object.assign(p,{r:R(3,11),vy:-R(.3,1),vx:R(-.2,.2),a:R(.25,.5)});
+else if(mode==="sparks")Object.assign(p,{r:R(1,2.6),vy:-R(.8,2.4),vx:R(-.5,.5),a:R(.6,1),c:Math.random()<.6?cols[0]:"#ff9a3c"});
+else if(mode==="dust")Object.assign(p,{r:R(.8,2),vy:R(.15,.5),vx:R(-.15,.15),a:R(.3,.7)});
+else if(mode==="bokeh")Object.assign(p,{r:R(14,44),vy:-R(.08,.3),vx:R(-.15,.15),a:R(.06,.16)});
+else if(mode==="gold")Object.assign(p,{r:R(.8,2.2),vy:R(-.1,.1),vx:R(-.1,.1),a:0,t:R(0,6.3),s:R(.01,.04),c:cols[0]});
+else if(mode==="confetti")Object.assign(p,{r:R(4,8),vy:R(.8,2),vx:R(-.6,.6),a:1,rot:R(0,6.3),vr:R(-.1,.1),c:cols[Math.floor(R(0,cols.length))]});
+p.ph=R(0,6.3);return p;}
+function size(){const b=cv.getBoundingClientRect();w=b.width;h=b.height;cv.width=w*dpr;cv.height=h*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+const n=Math.round(Math.min(mode==="bokeh"?22:mode==="confetti"?70:130,w*h/(mode==="bokeh"?40000:7000)));P=Array.from({length:n},()=>mk(true));}
+function tick(){x.clearRect(0,0,w,h);
+for(let i=0;i<P.length;i++){const p=P[i];p.ph+=.02;p.x+=p.vx+Math.sin(p.ph)*(mode==="snow"||mode==="confetti"?.4:.15);p.y+=p.vy;
+if(mode==="gold"){p.t+=p.s;p.a=(Math.sin(p.t)+1)/2*.8;}
+if(p.y>h+20||p.y<-20||p.x<-30||p.x>w+30){P[i]=mk(false);continue;}
+x.globalAlpha=p.a;
+if(mode==="bubbles"){x.strokeStyle="#fff";x.lineWidth=1.5;x.beginPath();x.arc(p.x,p.y,p.r,0,6.3);x.stroke();x.fillStyle="#fff";x.globalAlpha=p.a*.6;x.beginPath();x.arc(p.x-p.r*.35,p.y-p.r*.35,p.r*.22,0,6.3);x.fill();}
+else if(mode==="confetti"){p.rot+=p.vr;x.save();x.translate(p.x,p.y);x.rotate(p.rot);x.scale(1,Math.abs(Math.sin(p.ph*2)));x.fillStyle=p.c;x.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);x.restore();}
+else{x.fillStyle=p.c||"#fff";x.beginPath();x.arc(p.x,p.y,p.r,0,6.3);x.fill();}}
+x.globalAlpha=1;raf=on?requestAnimationFrame(tick):0;}
+const ro=new ResizeObserver(size);ro.observe(cv);size();
+const io=new IntersectionObserver(es=>{const v=es[0].isIntersecting;if(v&&!on){on=true;raf=requestAnimationFrame(tick);}else if(!v){on=false;cancelAnimationFrame(raf);}});io.observe(cv);
+const vis=()=>{if(document.hidden){on=false;cancelAnimationFrame(raf);}else if(!on){on=true;raf=requestAnimationFrame(tick);}};document.addEventListener("visibilitychange",vis);
+raf=requestAnimationFrame(tick);
+kill.push(()=>{on=false;cancelAnimationFrame(raf);ro.disconnect();io.disconnect();document.removeEventListener("visibilitychange",vis);});}
+
+/* countdown */
+function countdown(el,label,iso){const t=Date.parse(iso);
+el.innerHTML=`<span class="l">${esc(label)}</span>${["days","hrs","min","sec"].map(u=>`<div class="u"><b>0</b><span>${u}</span></div>`).join("")}`;
+const bs=el.querySelectorAll("b");
+function up(){let s=Math.max(0,Math.floor((t-Date.now())/1000));
+if(s===0){el.innerHTML=`<span class="l">${esc(label)}</span><div class="u"><b>Now</b><span>it's here</span></div>`;clearInterval(iv);return;}
+const v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60];
+v.forEach((n,i)=>{const z=String(n).padStart(i?2:1,"0");if(bs[i].textContent!==z)bs[i].textContent=z;});}
+const iv=setInterval(up,1000);up();kill.push(()=>clearInterval(iv));}
+
+/* reveals, tilt, ripple */
+function reveals(root){const els=root.querySelectorAll(".rv");
+if(RM()||!("IntersectionObserver" in window)){els.forEach(e=>e.classList.add("in"));return;}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add("in");io.unobserve(t);setTimeout(()=>{t.style.transitionDelay="";},1300);}}),{threshold:.12,rootMargin:"0px 0px -40px 0px"});
+els.forEach(e=>io.observe(e));kill.push(()=>io.disconnect());}
+function tilt(root){if(RM()||!matchMedia("(pointer:fine)").matches)return;
+root.querySelectorAll(".card.tl").forEach(c=>{
+c.addEventListener("pointermove",e=>{const b=c.getBoundingClientRect(),px=(e.clientX-b.left)/b.width-.5,py=(e.clientY-b.top)/b.height-.5;c.style.transform=`perspective(700px) rotateX(${(-py*8).toFixed(2)}deg) rotateY(${(px*10).toFixed(2)}deg) translateY(-4px)`;});
+c.addEventListener("pointerleave",()=>{c.style.transform="";});});}
+document.addEventListener("pointerdown",e=>{const b=e.target.closest(".btn,button,nav a.cta");if(!b||RM())return;const r=b.getBoundingClientRect(),s=Math.max(r.width,r.height),sp=document.createElement("span");sp.className="rip";sp.style.cssText=`width:${s}px;height:${s}px;left:${e.clientX-r.left-s/2}px;top:${e.clientY-r.top-s/2}px`;b.appendChild(sp);setTimeout(()=>sp.remove(),650);});
+const words=(s,base)=>esc(s).split(" ").map((w,i)=>`<span class="w" style="animation-delay:${(base+i*.07).toFixed(2)}s">${w}</span>`).join(" ");
+function typewrite(el,text){if(RM()){el.textContent=text;return;}el.textContent="";el.classList.add("typed");let i=0;const iv=setInterval(()=>{el.textContent=text.slice(0,++i);if(i>=text.length){clearInterval(iv);setTimeout(()=>el.classList.remove("typed"),1600);}},38);kill.push(()=>clearInterval(iv));}
+const lightsSvg=()=>{let s="";const c=["#ff4d6d","#ffd23f","#4cc9f0","#80ed99","#f7a1ff"];for(let i=0;i<40;i++){const x=12+i*30;s+=`<line x1="${x}" y1="0" x2="${x}" y2="8" stroke="#2b2b2b" stroke-width="2"/><circle cx="${x}" cy="14" r="6" fill="${c[i%5]}" style="animation-delay:${(i%7)*.23}s"/>`;}return `<div class="lights" aria-hidden="true"><svg viewBox="0 0 1200 26" preserveAspectRatio="xMinYMid slice"><path d="M0 4H1200" stroke="#2b2b2b" stroke-width="2"/>${s}</svg></div>`;};
+
+function index(){cleanup();
+document.title="Christmas website demos";
+app.innerHTML=`<header class="ixhead"><canvas aria-hidden="true"></canvas><div class="wrap"><h1>${words("Christmas website demos",0)}</h1><p class="rv">Seven sample one-page sites, one for each kind of business we're pitching. Each has its own look and motion, a live countdown, holiday hours, a Christmas offer, services with prices and a January booking form. Every business here is made up.</p></div></header>${lightsSvg()}
+<div class="wrap tiles">${D.map((d,i)=>`<a class="tile rv" style="${vars(d)};transition-delay:${i*.07}s" href="#${d.id}"><div class="art">${art[d.art](d.acc)}</div><div class="t"><div class="k">${esc(d.kind)}</div><h2>${esc(d.name)}</h2><div class="g">Open the demo <span aria-hidden="true">→</span></div></div></a>`).join("")}</div>`;
+particles(app.querySelector(".ixhead canvas"),"snow");reveals(app);}
+
+function demo(d){cleanup();const c=FX[d.id]||{};
+document.title=d.name+" (demo)";
+const H=(t,cls="")=>`<h2 class="rv ${cls}">${esc(t)}</h2>`;
+const right=c.type?`<div class="rv" style="display:grid;justify-items:center;gap:14px"><div class="flip" aria-label="Calendar turning from 23 December to 11 January"><div class="pg"><small>JAN</small><b>11</b>Back in the office</div><div class="pg dec"><small>DEC</small><b>23</b>Last day before the break</div></div></div>`:c.lay==="center"?"":art[d.art](d.acc);
+const top=c.lay==="center"?`<div style="width:min(260px,60vw)">${art[d.art](d.acc)}</div>`:"";
+const card=(i,n)=>c.flip?`<div class="flipc rv" style="transition-delay:${n*.08}s"><div class="in2"><div class="card fa" tabindex="0"><div class="ic">${c.ic}</div><h3>${esc(i[0])}</h3><div class="p">${esc(i[1])}</div><div class="d">Hover or tap to see more</div></div><div class="card fb" tabindex="0"><h3>${esc(i[0])}</h3><div class="d" style="color:#fff">${esc(i[2])}</div><button type="button" class="add" style="background:var(--acc);color:var(--onacc);padding:0 20px;margin-top:8px">Add to cart</button></div></div></div>`
+:`<div class="card tl rv" style="--r:${d.id==="cafe"?[-2,1.5,-1,2][n%4]:0}deg;transition-delay:${n*.08}s"><div class="ic">${c.ic}</div><h3>${esc(i[0])}</h3><div class="p">${esc(i[1])}</div><div class="d">${esc(i[2])}</div></div>`;
+app.innerHTML=`<div class="t-${d.id}" style="${vars(d)}">
+<div class="demo">Demo site for a made-up business. Names, prices and numbers are sample content. <a href="#">See all demos</a></div>
+<nav><div class="wrap"><b>${esc(d.name)}</b><a href="#x-svc">${esc(d.st)}</a><a href="#x-hrs">Hours</a><a class="all" href="#">All demos</a><a class="cta" href="#x-form">${esc(d.cta)}</a></div></nav>
+${c.lights?lightsSvg():""}
+<header class="hero ${c.lay}"><canvas aria-hidden="true"></canvas>${c.blobs?`<div class="blob" style="width:340px;height:340px;background:${d.acc};left:-80px;top:-60px"></div><div class="blob" style="width:280px;height:280px;background:#ffd9e2;right:10%;bottom:-80px;animation-delay:-5s"></div>`:""}${c.badge?`<svg class="badge" viewBox="0 0 130 130" aria-hidden="true"><defs><path id="bp" d="M65 65m-48 0a48 48 0 1 1 96 0a48 48 0 1 1-96 0"/></defs><circle cx="65" cy="65" r="62" fill="${d.acc}" opacity=".9"/><text><textPath href="#bp">${esc(c.badge+c.badge)}</textPath></text></svg>`:""}
+<div class="wrap"><div>${top}<div class="kind">${esc(d.kind)}</div><h1 class="${d.id==="medspa"?"shim":""}" aria-label="${esc(d.h1)}">${c.type?"":d.id==="medspa"?esc(d.h1):words(d.h1,.1)}</h1><p class="rv">${esc(d.sub)}</p><div class="btns"><a class="btn a" href="#x-form">${esc(d.cta)}</a><a class="btn" href="#x-hrs">${esc(d.ht)}</a></div><div class="cd" aria-live="off"></div></div>${right}</div></header>
+${c.marq?`<div class="marq" aria-hidden="true">${[0,1].map(()=>`<div>${c.marq.map(m=>`${esc(m)}<i>✕</i>`).join("")}</div>`).join("")}</div>`:""}
+<div class="strip"><div class="wrap">${d.strip.map((s,i)=>`<span class="rv" style="transition-delay:${i*.1}s">${esc(s)}</span>`).join("")}</div></div>
+<div class="offer ${d.id==="gym"?"slant":""}"><div class="wrap"><div class="rv"><h2>${esc(d.ot)}</h2><p>${esc(d.ox)}</p></div><a class="btn a rv" href="#x-form">${esc(d.ob)}</a></div></div>
+${d.id==="trades"?`<section><div class="wrap temp"><div class="big rv" aria-hidden="true"><span id="tmp">38</span>°</div><div class="rv"><h2>Set it to 21° and stop watching the forecast.</h2><p class="lead">A split system serviced before the heat sets in runs cooler and quieter. Book now and we'll fit you in before the break.</p></div></div></section>`:""}
+<section id="x-svc"><div class="wrap">${H(d.st)}<div class="grid">${d.items.map(card).join("")}</div></div></section>
+<section id="x-hrs" style="padding-top:0"><div class="wrap two"><div>${H(d.ht)}${d.hours.map((h,i)=>`<div class="row rv ${/closed/i.test(h[1])?"closed":""}" style="transition-delay:${i*.06}s"><b>${esc(h[0])}</b><span>${esc(h[1])}</span></div>`).join("")}</div><div class="box rv"><h3>${esc(d.bt)}</h3><p>${esc(d.bx)}</p></div></div></section>
+<section id="x-form" class="formsec"><div class="wrap two"><div>${H(d.ft)}<p class="lead rv">${esc(d.fl)}</p><p class="note rv">This demo form doesn't send anything.</p></div>
+<form id="f" class="rv" novalidate><label>Name<input id="n" autocomplete="name"></label><label>Phone<input id="p" type="tel" autocomplete="tel"></label><label class="full">Email<input id="e" type="email" autocomplete="email"></label><label>What do you need?<select>${d.opts.map(o=>`<option>${esc(o)}</option>`).join("")}</select></label><label>When<select>${d.dates.map(o=>`<option>${esc(o)}</option>`).join("")}</select></label><label class="full">Anything else<textarea rows="3"></textarea></label><p class="err" id="er" role="alert"></p><button class="full" type="submit"><span class="t">Send</span><span class="sp" aria-hidden="true"></span></button><div class="ok" id="ok" role="status"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="${d.c1}"/><path d="M12 21l6 6 11-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="okt"></span></div></form></div></section>
+<footer><div class="wrap"><div><b>${esc(d.name)}</b><br>${esc(d.addr)}</div><div>Phone ${esc(d.ph)}<br>${esc(d.em)}</div><div><a href="#">See all demos</a></div></div></footer>
+${c.flip?`<div class="cart" aria-live="polite">Cart <span id="cc">0</span></div>`:""}</div>`;
+const hero=app.querySelector(".hero");
+particles(hero.querySelector("canvas"),c.fx,d);
+countdown(hero.querySelector(".cd"),c.cd[0],c.cd[1]);
+if(c.type){typewrite(hero.querySelector("h1"),d.h1);const fl=hero.querySelector(".flip");const tm=setTimeout(()=>fl.classList.add("go"),RM()?0:1400);kill.push(()=>clearTimeout(tm));}
+reveals(app);tilt(app);
+const nav=app.querySelector("nav"),sc=()=>nav.classList.toggle("sh",scrollY>40);addEventListener("scroll",sc,{passive:true});kill.push(()=>removeEventListener("scroll",sc));
+const tp=document.getElementById("tmp");
+if(tp){if(RM())tp.textContent="21";else{const io=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;io.disconnect();let v=38;const iv=setInterval(()=>{tp.textContent=--v;if(v<=21)clearInterval(iv);},90);kill.push(()=>clearInterval(iv));});io.observe(tp);kill.push(()=>io.disconnect());}}
+if(c.flip){let n=0;app.querySelectorAll(".add").forEach(b=>b.addEventListener("click",()=>{const cc=document.getElementById("cc"),ct=cc.parentElement;cc.textContent=++n;ct.classList.remove("bump");void ct.offsetWidth;ct.classList.add("bump");b.textContent="Added";setTimeout(()=>b.textContent="Add to cart",1200);}));}
+const f=document.getElementById("f"),er=document.getElementById("er"),ok=document.getElementById("ok"),bt=f.querySelector("button[type=submit]");
+f.addEventListener("submit",e=>{e.preventDefault();const n=document.getElementById("n").value.trim(),em=document.getElementById("e").value.trim(),p=document.getElementById("p").value.trim();ok.classList.remove("on");
+if(!n||!p||!/^\S+@\S+\.\S+$/.test(em)){er.textContent="Please add your name, phone and a valid email.";f.classList.remove("bad");void f.offsetWidth;f.classList.add("bad");return;}
+er.textContent="";bt.classList.add("busy");bt.disabled=true;
+const tm=setTimeout(()=>{bt.classList.remove("busy");bt.disabled=false;document.getElementById("okt").textContent=`Thanks ${n}. This is a demo, so nothing was sent. On a live site this would go straight to the business's inbox.`;ok.classList.add("on");f.reset();},RM()?0:900);kill.push(()=>clearTimeout(tm));});
+}
+function route(){const id=location.hash.slice(1);const d=D.find(x=>x.id===id);if(d)demo(d);else index();window.scrollTo(0,0);}
+document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#x-"]');if(!a)return;e.preventDefault();const t=document.getElementById(a.getAttribute("href").slice(1));if(t)t.scrollIntoView({behavior:RM()?"auto":"smooth"});});
+addEventListener("hashchange",route);route();
+}
+</script>
+</body>
+</html>
